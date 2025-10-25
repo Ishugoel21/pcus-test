@@ -1,0 +1,14 @@
+{
+  "id": "universe_dev_2_1761412349715_kcwnpu",
+  "name": "dev-2",
+  "createdAt": "2025-10-25T17:12:29.721Z",
+  "lastModified": "2025-10-25T17:12:29.722Z",
+  "baseCommit": "initial",
+  "files": [],
+  "metadata": {
+    "author": "Unknown",
+    "tags": [],
+    "status": "active",
+    "conflicts": []
+  }
+}
