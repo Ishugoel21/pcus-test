@@ -1,0 +1,14 @@
+{
+  "id": "universe_dev_1_1761411780053_4gy1sm",
+  "name": "dev-1",
+  "createdAt": "2025-10-25T17:03:00.057Z",
+  "lastModified": "2025-10-25T17:03:00.058Z",
+  "baseCommit": "initial",
+  "files": [],
+  "metadata": {
+    "author": "Unknown",
+    "tags": [],
+    "status": "active",
+    "conflicts": []
+  }
+}
